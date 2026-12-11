@@ -152,8 +152,6 @@ if (available) {
 | 10,000-25,000 | Full daylight (indirect) |
 | 32,000-100,000 | Direct sunlight |
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -164,6 +162,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-device-info`](https://github.com/Cap-go/capacitor-device-info) ([docs](https://capgo.app/docs/plugins/device-info/)) — Need more than Reading Android ambient light illuminance (lux)? `@capgo/capacitor-device-info` includes this plus Cross-platform CPU, memory, GPU, storage, thermal, pressure, and proximity telemetry.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
